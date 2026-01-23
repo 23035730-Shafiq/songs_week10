@@ -7,6 +7,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+
 const dbConfig = {
     host: process.env.DB_HOST,
     user: process.env.DB_USER,
