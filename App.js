@@ -4,7 +4,7 @@ import { View, Text, FlatList } from "react-native";
 export default function App() {
     const [songs, setSongs] = useState([]);
 
-    const myurl = "https://YOUR-RENDER-URL.onrender.com/songs"; // change this
+    const myurl = "https://songs-week10.onrender.com/songs"; // change this
 
 
     useEffect(() => {
